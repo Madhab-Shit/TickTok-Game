@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+</head>
+<body class="bg-black"><div class="w-[100%]  h-[70vh]">
+   <div class="absolute left-[40%] w-[70%] h-[30vh] bg-[#4d4d5280] ml-[auto] mr-[auto] mt-[10%] flex flex-wrap border-[2px] border-black md:w-[19%] md:h-[45vh] justify-evenly pt-[1%] rounded-[5%]">
+        <div class="w-[28%] h-[25%] bg-[#58586f80] border-[2px] rounded-[10px] border-black" onclick="x()"><p  id="madhab" class="text-center text-5xl " ></p></div>
+        <div class="w-[28%] h-[25%] bg-[#58586f80] border-[2px] rounded-[10px] border-black" onclick="y()"><p  id="madha" class="text-center text-5xl" ></p></div>
+        <div class="w-[28%] h-[25%] bg-[#58586f80] border-[2px] rounded-[10px] border-black" onclick="m()"><p id="madh" class="text-center text-5xl" ></p></div>
+        <div class="w-[28%] h-[25%] bg-[#58586f80] border-[2px] rounded-[10px] border-black" onclick="d()"><p id="mad" class="text-center text-5xl" ></p></div>
+        <div class="w-[28%] h-[25%] bg-[#58586f80] border-[2px] rounded-[10px] border-black" onclick="n()"><p id="abhi" class="text-center text-5xl" ></p></div>
+        <div class="w-[28%] h-[25%] bg-[#58586f80] border-[2px] rounded-[10px] border-black" onclick="b()"><p id="pritam" class="text-center text-5xl" ></p></div>
+        <div class="w-[28%] h-[25%] bg-[#58586f80] border-[2px] rounded-[10px] border-black" onclick="s()"><p id="prita" class="text-center text-5xl" ></p></div>
+        <div class="w-[28%] h-[25%] bg-[#58586f80] border-[2px] rounded-[10px] border-black" onclick="h()"><p id="prit" class="text-center text-5xl" ></p></div>
+        <div class="w-[28%] h-[25%] bg-[#58586f80] border-[2px] rounded-[10px] border-black" onclick="i()"><p id="pri" class="text-center text-5xl" ></p></div>
+        
+   </div>
+   
+    <div class="w-[30%] h-[40vh] bg-white relative top-[15%] left-[35%] p-5 rounded-[10px] hidden" id="game">
+        <p id="textcontent" class="text-3xl text-center mt-10 "></p>
+        <button class="w-[18%] h-[7vh] text-3xl bg-[#0df7e1] rounded-[5px] mt-[25%] ml-[40%] " onclick="displayhi()">OK</button>
+    </div>
+    </div>
+    <div class="text-center mt-5">
+            <button class="w-[10%] h-[8vh] bg-[#0df7e1] text-3xl text-white rounded-[10px]" onclick="resetbutton()">Reset</button>
+    </div>
+   <script>
+    var a=1;
+    var f="";
+    var l="";
+    var k="";
+    var n2="";
+    var n21=""
+    var n22="";
+    var s3="";
+    var s31="";
+    var s32="";
+    function x()
+    {
+       if(f==""){
+        if(a==1)
+        {
+           f= document.getElementById('madhab').innerHTML="x";
+            document.getElementById('madhab').style.color="#1111e0"
+            a=a+1;
+            f="a";
+        }
+        else
+        {
+            document.getElementById('madhab').innerHTML="o";
+             document.getElementById('madhab').style.color="#0df7e1"
+            a=a-1;
+            f="b";
+        }
+        if(f==l&&f==k||f==n2&&f==s3||f==n21&&f==s32)
+        {
+            document.getElementById('game').style.display="block";
+            if(f=="a")
+                document.getElementById("textcontent").innerHTML="X Win The Game"
+            else
+                document.getElementById("textcontent").innerHTML="O Win The Game"
+        }
+    }
+    }
+    function y()
+    {
+       if(l==""){
+        if(a==1)
+        {
+           l= document.getElementById('madha').innerHTML="x";
+             document.getElementById('madha').style.color="#1111e0"
+            a=a+1;
+            l="a"
+        }
+        else
+        {
+            document.getElementById('madha').innerHTML="o";
+             document.getElementById('madha').style.color="#0df7e1"
+            a=a-1;
+            l="b"
+        }
+        console.log(l)
+        if(f==l&&f==k||l==n21&&l==s31)
+        {
+           document.getElementById('game').style.display="block"
+           if(l=="a")
+                document.getElementById("textcontent").innerHTML="X Win The Game"
+            else
+                document.getElementById("textcontent").innerHTML="O Win The Game"
+        }
+    }
+    }
+    function m()
+    {
+       if(k==""){
+        if(a==1)
+        {
+            k=document.getElementById('madh').innerHTML="x";
+             document.getElementById('madh').style.color="#1111e0"
+            a=a+1;
+            k="a";
+        }
+        else
+        {
+            document.getElementById('madh').innerHTML="o";
+             document.getElementById('madh').style.color="#0df7e1"
+            a=a-1;
+            k="b"
+        }
+        console.log(k)
+        if(f==l&&f==k||k==n22&&k==s32||k==n21&&k==s3)
+        {
+           document.getElementById('game').style.display="block"
+           if(k=="a")
+                document.getElementById("textcontent").innerHTML="X Win The Game"
+            else
+                document.getElementById("textcontent").innerHTML="O Win The Game"
+        }
+    }
+    }
+    function d()
+    {
+       if(n2==""){
+        if(a==1)
+        {
+            document.getElementById('mad').innerHTML="x";
+             document.getElementById('mad').style.color="#1111e0"
+            a=a+1;
+            n2="a";
+            
+        }
+        else
+        {
+            document.getElementById('mad').innerHTML="o";
+             document.getElementById('mad').style.color="#0df7e1"
+            a=a-1;
+            n2="b"
+        }
+        if(n2==n21&&n2==n22||f==n2&&f==s3)
+        {
+            document.getElementById('game').style.display="block"
+            if(n2=="a")
+                document.getElementById("textcontent").innerHTML="X Win The Game"
+            else
+                document.getElementById("textcontent").innerHTML="O Win The Game"
+        }
+    }
+    }
+    function n()
+    {
+       if(n21==""){
+        if(a==1)
+        {
+            document.getElementById('abhi').innerHTML="x";
+             document.getElementById('abhi').style.color="#1111e0"
+            a=a+1;
+            n21="a"
+        }
+        else
+        {
+            document.getElementById('abhi').innerHTML="o";
+             document.getElementById('abhi').style.color="#0df7e1"
+            a=a-1;
+            n21="b"
+        }
+        if(n2==n21&&n2==n22||l==n21&&l==s31||f==n21&&f==s32||k==n21&&k==s3)
+        {
+            document.getElementById('game').style.display="block"
+            if(n21=="a")
+                document.getElementById("textcontent").innerHTML="X Win The Game"
+            else
+                document.getElementById("textcontent").innerHTML="O Win The Game"
+        }}
+    }
+    function b()
+    {
+        if(n22==""){
+        if(a==1)
+        {
+            document.getElementById('pritam').innerHTML="x";
+             document.getElementById('pritam').style.color="#1111e0"
+            a=a+1;
+            n22="a";
+        }
+        else
+        {
+            document.getElementById('pritam').innerHTML="o";
+             document.getElementById('pritam').style.color="#0df7e1"
+            a=a-1;
+            n22="b"
+        }
+        if(n2==n21&&n2==n22||k==n22&&k==s32)
+        {
+            document.getElementById('game').style.display="block"
+            if(n22=="a")
+                document.getElementById("textcontent").innerHTML="X Win The Game"
+            else
+                document.getElementById("textcontent").innerHTML="O Win The Game"
+        }}
+    }
+    function s()
+    {
+       if(s3==""){
+        if(a==1)
+        {
+            document.getElementById('prita').innerHTML="x";
+             document.getElementById('prita').style.color="#1111e0"
+            a=a+1;
+            s3="a"
+        }
+        else
+        {
+            document.getElementById('prita').innerHTML="o";
+            document.getElementById('prita').style.color="#0df7e1"
+            a=a-1;
+            s3="b"
+        }
+        if(s3==s31&&s3==s32||f==n2&&f==s3||k==n21&&k==s3)
+        {
+            document.getElementById('game').style.display="block"
+            if(s3=="a")
+                document.getElementById("textcontent").innerHTML="X Win The Game"
+            else
+                document.getElementById("textcontent").innerHTML="O Win The Game"
+        }
+    }
+    }
+    function h()
+    {
+       if(s31==""){
+        if(a==1)
+        {
+            document.getElementById('prit').innerHTML="x";
+             document.getElementById('prit').style.color="#1111e0"
+            a=a+1;
+            s31="a";
+        }
+        else
+        {
+            document.getElementById('prit').innerHTML="o";
+            document.getElementById('prit').style.color="#0df7e1"
+            a=a-1;
+            s31="b";
+        }
+        if(s3==s31&&s3==s32||l==n21&&l==s31)
+        {
+           document.getElementById('game').style.display="block"
+           if(s31=="a")
+                document.getElementById("textcontent").innerHTML="X Win The Game"
+            else
+                document.getElementById("textcontent").innerHTML="O Win The Game"
+        }}
+    }
+    function i()
+    {
+       if(s32==""){
+        if(a==1)
+        {
+            document.getElementById('pri').innerHTML="x";
+             document.getElementById('pri').style.color="#1111e0"
+            a=a+1;
+            s32="a";
+        }
+        else
+        {
+            document.getElementById('pri').innerHTML="o";
+            document.getElementById('pri').style.color="#0df7e1"
+            a=a-1;
+            s32="b";
+        }
+        if(s3==s31&&s3==s32||k==n22&&k==s32||f==n21&&f==s32)
+        {
+            document.getElementById('game').style.display="block"
+            if(s32=="a")
+                document.getElementById("textcontent").innerHTML="X Win The Game"
+            else
+                document.getElementById("textcontent").innerHTML="O Win The Game"
+        }}
+    }
+    function displayhi()
+    {
+        document.getElementById('game').style.display="none"
+        a=1;
+        f="";
+        l="";
+        k="";
+        n2="";
+        n21=""
+        n22="";
+        s3="";
+        s31="";
+        s32="";
+        document.getElementById('madhab').innerHTML=""
+        document.getElementById('madha').innerHTML=""
+        document.getElementById('madh').innerHTML=""
+        document.getElementById('mad').innerHTML=""
+        document.getElementById('abhi').innerHTML=""
+        document.getElementById('pritam').innerHTML=""
+        document.getElementById('prita').innerHTML=""
+        document.getElementById('prit').innerHTML=""
+        document.getElementById('pri').innerHTML=""
+    }
+    function resetbutton()
+    {
+        a=1;
+        f="";
+        l="";
+        k="";
+        n2="";
+        n21=""
+        n22="";
+        s3="";
+        s31="";
+        s32="";
+        document.getElementById('madhab').innerHTML=""
+        document.getElementById('madha').innerHTML=""
+        document.getElementById('madh').innerHTML=""
+        document.getElementById('mad').innerHTML=""
+        document.getElementById('abhi').innerHTML=""
+        document.getElementById('pritam').innerHTML=""
+        document.getElementById('prita').innerHTML=""
+        document.getElementById('prit').innerHTML=""
+        document.getElementById('pri').innerHTML=""
+    } 
+     </script>
+</body>
+</html>
